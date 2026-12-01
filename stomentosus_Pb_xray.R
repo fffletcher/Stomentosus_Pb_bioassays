@@ -6,7 +6,6 @@ library(stringr)
 library(tibble)
 library(ggplot2)
 
-setwd("~/Desktop/")
 dir.create("R_output", showWarnings = FALSE)
 
 keep_isolates <- c("Control", "St133")
