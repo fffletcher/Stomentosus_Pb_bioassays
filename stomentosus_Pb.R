@@ -6,7 +6,6 @@ library(rstatix)
 library(tidyr)
 library(multcompView)
 
-setwd("~/Desktop/")
 dir.create("figures", showWarnings = FALSE)
 
 trt_name <- "Pb"
