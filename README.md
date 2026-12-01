@@ -1,6 +1,6 @@
 # Suillus Pb bioassays
 
-Data and R code for the Pb bioassay experiments with *Suillus* isolates on pine seedlings.
+Data and R code for the Pb bioassay experiments with a Pb tolerant *Suillus tomentosus* isolate on pine seedlings.
 
 ## Files
 
